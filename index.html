@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Abdikarim is a frontend developer in Somalia building responsive interfaces with Vue.js. Explore his selected work and tech stack.">
+        <script>
+            (() => {
+                let theme;
+                try {
+                    theme = localStorage.getItem('abdikarim-theme');
+                } catch {}
+                const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                document.documentElement.dataset.theme =
+                    theme === 'dark' || theme === 'light' ? theme : prefersDark ? 'dark' : 'light';
+            })();
+        </script>
+        <title>Abdikarim · Frontend Developer</title>
+    </head>
+    <body>
+        <div id="app"></div>
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>
