@@ -5,7 +5,7 @@ import { reactive } from 'vue';
 // Later, if the API moves to another domain, put its full address here.
 const API_URL = 'http://localhost:8000/api/projects';
 
-// Fallback shown if the API is unreachable (same data you had before).
+// Fallback shown if the API is unreacable (same data you had before).
 const fallback = [
   {
     id: 'nexcent',
