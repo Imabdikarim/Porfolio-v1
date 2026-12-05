@@ -4,6 +4,7 @@ import ThemeToggle from './ThemeToggle.vue';
 import { profile } from '../data/profile.js';
 
 const links = [
+    { name: 'home', label: 'Home' },
     { name: 'work', label: 'Work' },
     { name: 'about', label: 'About' },
     { name: 'contact', label: 'Contact' },
