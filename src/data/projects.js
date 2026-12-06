@@ -3,7 +3,7 @@ import { reactive } from 'vue';
 // Where the public API lives.
 // Local: the site and the API share one server, so a relative address works.
 // Later, if the API moves to another domain, put its full address here.
-const API_URL = 'http://localhost:8000/api/projects';
+const API_URL = 'https://laravel-setup.wasmer.app/api/projects';
 
 // Fallback shown if the API is unreachable (same data you had before).
 const fallback = [
